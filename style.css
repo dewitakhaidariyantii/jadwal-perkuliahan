@@ -1,0 +1,153 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f0ff;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(135deg, #9270d6, #c5a6ed);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.profile {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ddd;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.profile h2 {
+    color: #8057bd;
+    margin-bottom: 10px;
+}
+
+.judul {
+    color: #8057bd;
+    margin-bottom: 15px;
+}
+
+.table-container {
+    overflow-x: auto;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th {
+    background: #a88bdc;
+    color: white;
+    padding: 15px;
+}
+
+td {
+    padding: 14px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+    background: #f0e9ff;
+}
+
+/* Tombol Tambah */
+button {
+    background: #9270d6;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #704bb4;
+}
+
+/* Tombol Hapus */
+button.hapus {
+    background: #e76b7b;
+    color: white;
+    padding: 9px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button.hapus:hover {
+    background: #c93650;
+}
+
+.form-jadwal {
+    background: white;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+.form-jadwal h2 {
+    color: #8057bd;
+    margin-bottom: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #d5c5ed;
+    border-radius: 7px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #9270d6;
+}
+
+footer {
+    background: #9270d6;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+    }
+
+    th, td {
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    button.hapus {
+        padding: 7px 10px;
+    }
+}
